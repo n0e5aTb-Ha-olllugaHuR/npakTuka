@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TopWorkspace.Data")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9c35603386aa5726720c57e71299f1216338a625")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a8d9508bbef92b7b25ae4fb9e578a6a5ad1b4316")]
 [assembly: System.Reflection.AssemblyProductAttribute("TopWorkspace.Data")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TopWorkspace.Data")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
